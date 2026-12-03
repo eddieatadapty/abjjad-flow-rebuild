@@ -1,0 +1,74 @@
+{
+  "flows": [
+    {
+      "channel": "Meta",
+      "headline": "أسبوعك المجاني جاهز",
+      "paywall_opens_on": "Yearly, after the free week shown day by day: today, a reminder on day 5, the renewal on day 7",
+      "note": "asks “ماذا تريد أن تشعر اليوم؟” and asks for the rating after the first chapter, through Apple’s prompt, with no reward"
+    },
+    {
+      "channel": "Meta",
+      "headline": "موسى كل عصر",
+      "paywall_opens_on": "«موسى كل عصر» on top, Yearly preselected at SAR 29.92 a month, 19% less than monthly",
+      "note": "the free sample opens on the ad’s quote, highlighted and saved"
+    },
+    {
+      "channel": "Meta",
+      "headline": "وقت الطريق ما عاد يضيع",
+      "paywall_opens_on": "Yearly, under 4.6 from 6.8K Saudi ratings and a review about reading in the car",
+      "note": "«الجلاد تحت جلدي» playing in driving mode before any price"
+    }
+  ],
+  "prices": {
+    "yearly": "SAR 359.00",
+    "monthly": "SAR 36.99",
+    "trial": "none",
+    "source": "Saudi App Store listing, In-App Purchases (“Abjjad Unlimited - Annual”, “Abjjad Unlimited - Monthly”); US $143.99 / $14.99"
+  },
+  "today": {
+    "text": "every ad, whatever it promised, leads to the same App Store page and one first launch",
+    "source": "audit_frames"
+  },
+  "asks": [
+    "ماذا تريد أن تشعر اليوم؟",
+    "بعد «موسى كل عصر»، ماذا تحب أن تقرأ؟",
+    "متى تستمع غالباً؟"
+  ],
+  "paywall": {
+    "headline": "أسبوعك المجاني: رفّ «توقف وتنفس» وكل المكتبة",
+    "uses_answers": true
+  },
+  "rebuild": "each Meta ad opens its own first launch: the ad’s promise first, one question, a first read or listen before any price, and a paywall that names what they came for",
+  "ideas": [
+    {
+      "n": 1,
+      "title": "Let them read or listen before any price",
+      "screen": "First read",
+      "outcome": "CR +10–20%"
+    },
+    {
+      "n": 2,
+      "title": "Open on the ad’s own promise",
+      "screen": "Arrive",
+      "outcome": "CR +5–15%"
+    },
+    {
+      "n": 3,
+      "title": "Give the free week, then ask for the rating",
+      "screen": "Paywall",
+      "outcome": "CR +5–10%"
+    },
+    {
+      "n": 4,
+      "title": "Make the year’s saving visible, in riyals",
+      "screen": "Paywall",
+      "outcome": "ARPU +10–15%"
+    },
+    {
+      "n": 5,
+      "title": "Ask one thing, and name it on the paywall",
+      "screen": "One question",
+      "outcome": "CR +5–10%"
+    }
+  ]
+}
